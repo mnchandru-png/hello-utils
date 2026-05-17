@@ -1,5 +1,5 @@
 def reverse_string(s):
-    """Return the reveresed version of a string."""
+    """Return the reversed version of a string."""
     return s[::-1]
 
 

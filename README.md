@@ -6,7 +6,7 @@ A small collection of Python string utility functions.
 
 - `reverse_string(s)` — returns the reversed version of a string
 - `is_palindrome(s)` — returns `True` if the string reads the same forwards and backwards
-- `word_count(s)` — returns the number of wrods in a string
+- `word_count(s)` — returns the number of words in a string
 
 ## Usage
 
